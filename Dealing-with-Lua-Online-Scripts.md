@@ -6,8 +6,8 @@ It is important to know that scripts **cannot be hidden**. CSP will print the di
 
 # Useful links:
 
-- Main CSP Wiki Page for Server Scripts
-- Some other options I found
+- [Main CSP Wiki Page for Server Scripts](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options)
+- [Some other options I found](https://github.com/Ereebay/cheesy-lua-archive/wiki/Extra-CSP-Server-Config-Values)
 
 # Usage
 
